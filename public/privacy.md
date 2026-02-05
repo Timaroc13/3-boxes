@@ -146,7 +146,10 @@ The Game's smart contract code is open-source and verifiable on Basescan. All ga
 
 ## 18. Contact
 
-For privacy questions, contact: [Your Contact Information]
+For privacy questions, you can:
+- Review the open-source code on GitHub: https://github.com/Timaroc13/3-boxes
+- Submit issues via GitHub repository
+- All operations are transparent on-chain at contract address: `0xbE347EB04E7a3539a29e2E91fd0a115DbfC1faE0`
 
 ## 19. Consent
 

@@ -52,9 +52,9 @@ By accessing and using the 3 Boxes game ("the Game"), you accept and agree to be
 - We do not guarantee continuous, uninterrupted, or error-free operation
 - Vault balance may be depleted, making prizes unavailable
 
-## 6. Testnet and Experimental Nature
+## 6. Mainnet Deployment with Experimental Randomness
 
-**CRITICAL NOTICE**: This Game is deployed in an **EXPERIMENTAL/TESTNET CAPACITY ONLY**.
+**CRITICAL NOTICE**: This Game is deployed on **BASE MAINNET** but uses **EXPERIMENTAL-GRADE RANDOMNESS**.
 
 ### Randomness Implementation
 The Game currently uses **deterministic randomness** based on on-chain data (block hash, timestamp, player address, game counters). This implementation:
@@ -71,8 +71,8 @@ Due to deterministic randomness:
 - Winning outcomes could be front-run or back-run by MEV searchers
 - The game outcome can be known before your transaction is confirmed
 
-### Testnet Deployment Rationale
-This Game remains on testnet (or uses testnet-grade randomness) because:
+### Experimental Randomness Rationale
+This Game uses testnet-grade randomness on mainnet because:
 - **Chainlink VRF costs $1-7.50 per game** (20-150% of the 5 USDC entry fee)
 - Operating costs would exceed revenue, making the Game unsustainable
 - This is a hypercasual entertainment experiment, not a production gambling platform
@@ -93,7 +93,8 @@ For a production mainnet version, the following would be required:
 
 ## 7. Smart Contract
 
-- The Game operates via smart contract at: [Contract Address]
+- The Game operates via smart contract at: `0xbE347EB04E7a3539a29e2E91fd0a115DbfC1faE0`
+- View on Basescan: https://basescan.org/address/0xbE347EB04E7a3539a29e2E91fd0a115DbfC1faE0
 - You are responsible for reviewing the contract code
 - All game logic is transparent and verifiable on-chain
 - Contract source code is available on Basescan
@@ -133,7 +134,7 @@ You agree to indemnify and hold harmless the Game operators from any claims, dam
 We reserve the right to modify these Terms at any time. Continued use of the Game after changes constitutes acceptance of the updated Terms.
 
 ## 13. Governing Law
-
+applicable to blockchain-based applications. Users are responsible for compliance with their local laws and regulations. By using this Game, you agree to resolve disputes through the transparent on-chain mechanisms of the Base network
 These Terms are governed by the laws of [Your Jurisdiction]. Any disputes shall be resolved in the courts of [Your Jurisdiction].
 
 ## 14. No Financial Advice
